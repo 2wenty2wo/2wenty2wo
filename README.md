@@ -1,4 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/2wenty2wo/2wenty2wo/output/snake-dark.svg">
-  <img alt="a snake eating my contribution graph" src="https://raw.githubusercontent.com/2wenty2wo/2wenty2wo/output/snake.svg">
-</picture>
+<p align="center">
+  <img src="win95.svg" width="430" alt="Windows 95 error dialog: This person has performed an illegal operation and will be shut down. If the problem persists, make something else.">
+</p>
