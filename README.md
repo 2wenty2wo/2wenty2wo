@@ -1,3 +1,1 @@
-<p align="center">
-  <img src="win95.svg" width="430" alt="Windows 95 error dialog: This person has performed an illegal operation and will be shut down. If the problem persists, make something else.">
-</p>
+<img src="pills.svg" width="100%" alt="A round pink creature chomps its way along a neon maze, eating pills. Things get weird.">
